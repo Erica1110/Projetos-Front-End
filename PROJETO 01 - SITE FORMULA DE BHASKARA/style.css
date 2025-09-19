@@ -1,0 +1,16 @@
+body {
+    background-color: beige;
+}
+ h1{
+    text-align: center;
+    text-transform: uppercase;
+ }
+
+ img{
+    display: block;
+    margin: 0 auto;
+ }
+
+ p{
+   text-align: justify;
+ }
