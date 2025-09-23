@@ -1,0 +1,21 @@
+body {
+    text-align: center;
+    background-color: rgb(166, 207, 180);
+}
+
+table {
+    font-family: serif;
+    margin: 0 auto; 
+    border: 1px solid black
+}
+
+
+tr, td {
+    text-align: left;
+    border: 1px solid black; 
+}
+
+
+.darkslategray {
+    color: darkslategray;
+}
